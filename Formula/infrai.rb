@@ -1,36 +1,36 @@
 class Infrai < Formula
   desc "Read-only multi-model agent CLI for infrastructure diagnostics"
   homepage "https://github.com/agardenat/infrai"
-  version "0.119.0"
+  version "0.119.1"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/agardenat/infrai/releases/download/v0.119.0"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "ecc2212dac755fbf2071eafa3b14f92b60502b0bae80cc1c434c23dd578e3d6e"
-    sha256 cellar: :any_skip_relocation, ventura:       "d03cc8792b6431bd13c69a8d3f56c53e34087240cee42d451228bd4d33190c8f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "262f70d945e7e5717b6c6a9ff8c942361b09e08e438f4f3a1e2e90bf02a85786"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "2cfc2ebcf696f9e4fff902e824d4478098b5625532b833488db7680e496f0aeb"
+    root_url "https://github.com/agardenat/infrai/releases/download/v0.119.1"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "6e5ed1a1728e8998182fea2ce56a0252e0b3e7938fe410c7380295fb0236eb66"
+    sha256 cellar: :any_skip_relocation, ventura:       "5332d536f8c9fae8e14ab02d52eee5e9050e9db95d5a26b59539f391a642d634"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "cacbee7fd103f0a17053f0678eb3ee8828d84ad9dac9397b4e520abd2f796e2d"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "e6429f204a7858c252256a4a21e81996b8fd2fb4d7457e8ecd6036992678b35e"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/agardenat/infrai/releases/download/v0.119.0/infrai_0.119.0_darwin_arm64.tar.gz"
-      sha256 "45c9a342ad19d1402bfea395906c18e6b7ee676795464608e5bd63ee21dc9095"
+      url "https://github.com/agardenat/infrai/releases/download/v0.119.1/infrai_0.119.1_darwin_arm64.tar.gz"
+      sha256 "da3ccdb104332147d1a9acb19fb5064435a39b927aaa7cfe3538efe2905a0818"
     end
     on_intel do
-      url "https://github.com/agardenat/infrai/releases/download/v0.119.0/infrai_0.119.0_darwin_amd64.tar.gz"
-      sha256 "acf7eb53b6b4eeccd23078bda87964048d6862890a7b039eded9a117b531d598"
+      url "https://github.com/agardenat/infrai/releases/download/v0.119.1/infrai_0.119.1_darwin_amd64.tar.gz"
+      sha256 "7835c3165478453143dc1accce1d0d53f072561d8ec6d2d2e390ec8237256464"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agardenat/infrai/releases/download/v0.119.0/infrai_0.119.0_linux_arm64.tar.gz"
-      sha256 "0bb8b1846142d389ad7eb4aa0070394ca1d0b19b3342368bc15b56363ff08926"
+      url "https://github.com/agardenat/infrai/releases/download/v0.119.1/infrai_0.119.1_linux_arm64.tar.gz"
+      sha256 "46ae1d1e35d1a81ed7afd5d09042033f09dcdb8ff05f74386ef5bb7fe186ab50"
     end
     on_intel do
-      url "https://github.com/agardenat/infrai/releases/download/v0.119.0/infrai_0.119.0_linux_amd64.tar.gz"
-      sha256 "ce3bda31ac6e7389b34f3c9d4de8ba2166eb91da14b6b3e3cad5156053d3af17"
+      url "https://github.com/agardenat/infrai/releases/download/v0.119.1/infrai_0.119.1_linux_amd64.tar.gz"
+      sha256 "8b90f35346cf684d58b9dff27b29729891e57a15b8948f67733e88edad9af993"
     end
   end
 
